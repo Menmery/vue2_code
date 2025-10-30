@@ -6,7 +6,7 @@
     "moduleResolution": "node",
     "paths": {
       "@/*": [
-        "src/*"
+        "32_router-link高亮标签/*"
       ]
     },
     "lib": [

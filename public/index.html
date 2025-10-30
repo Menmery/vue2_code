@@ -8,10 +8,15 @@
     <title><%= htmlWebpackPlugin.options.title %></title>
   </head>
   <body>
+    <!-- 给不支持js的浏览器提示 -->
     <noscript>
       <strong>We're sorry but <%= htmlWebpackPlugin.options.title %> doesn't work properly without JavaScript enabled. Please enable it to continue.</strong>
     </noscript>
-    <div id="app"></div>
+
+    <!-- vue管理的容器，动态渲染 -->
+    <div id="app">
+      <!-- 通过app.vue 提供结构渲染 -->
+    </div>
     <!-- built files will be auto injected -->
   </body>
 </html>
